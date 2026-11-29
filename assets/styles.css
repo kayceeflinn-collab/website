@@ -188,6 +188,10 @@ em.gold, .gold-text { color: var(--gold-deep); font-style: normal; }
 .site-header .wrap { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; }
 .brand { grid-column: 2; justify-self: center; display: flex; flex-direction: column; align-items: center; gap: 4px; color: var(--gold-deep); text-decoration: none; line-height: normal; }
 .header-line { display: block; width: 1px; height: 56px; background: linear-gradient(to bottom, var(--gold), transparent); }
+.icon-flank { display: flex; align-items: center; justify-content: center; gap: 16px; }
+.icon-flank .flank-line { display: block; width: 90px; height: 1px; }
+.icon-flank .flank-line:first-child { background: linear-gradient(to right, transparent, var(--gold)); }
+.icon-flank .flank-line:last-child { background: linear-gradient(to left, transparent, var(--gold)); }
 .brand-mark {
   display: block;
   height: 62px; width: auto; aspect-ratio: 1355.1 / 263.7;
