@@ -298,7 +298,7 @@ em.gold, .gold-text { color: var(--gold-deep); font-style: normal; }
 .curtain-edge.right { right: 0; transform: scaleX(-1); }
 
 .hero-inner { position: relative; z-index: 1; max-width: 940px; padding: 0 var(--gutter); }
-.hero .icon-mark { width: clamp(130px, 14vw, 180px); color: var(--gold-deep); margin: 20px auto 24px; }
+.hero .icon-mark { width: clamp(110px, 12vw, 154px); color: var(--gold-deep); margin: 20px auto 24px; }
 .hero h1 { color: var(--burgundy); margin-bottom: 26px; }
 .hero h1 .all-in {
   font-family: var(--font-logo); letter-spacing: .04em; color: var(--gold-deep);
